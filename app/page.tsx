@@ -1,0 +1,187 @@
+'use client';
+
+import { useState, useEffect } from 'react';
+import { Sale } from '@/types/sale';
+import Link from 'next/link';
+
+export default function Home() {
+  const [sales, setSales] = useState<Sale[]>([]);
+  const [note, setNote] = useState('');
+  
+  // Ημερομηνία σήμερα ως default format YYYY-MM-DD
+  const todayStr = new Date('2026-08-20').toISOString().split('T')[0];
+
+  const [form, setForm] = useState({
+    fullName: '',
+    phone: '',
+    email: '',
+    interestCar: '',
+    paymentMethod: 'Μετρητά' as 'Μετρητά' | 'Δάνειο',
+    purchasedCar: '',
+    mileage: 0,
+    fuelType: 'Βενζίνη' as 'Βενζίνη' | 'Diesel' | 'Hybrid' | 'Electric',
+    purchaseValue: 0,
+    workDone: '',
+    profit: 0,
+    garageReturn: 'Όχι' as 'Ναι' | 'Όχι',
+    date: todayStr, // <-- Προσθήκη πεδίου ημερομηνίας
+  });
+
+  // Φόρτωση δεδομένων
+  useEffect(() => {
+    fetch('/api/sales')
+      .then((res) => res.json())
+      .then((data) => setSales(data));
+  }, []);
+
+  // AI Smart Paste Logic
+  const handleAiParse = async () => {
+    const res = await fetch('/api/ai-parse', {
+      method: 'POST',
+      body: JSON.stringify({ text: note }),
+    });
+    const data = await res.json();
+    setForm(prev => ({ 
+      ...prev, 
+      ...data, 
+      date: data.date || todayStr 
+    }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const res = await fetch('/api/sales', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(form),
+    });
+    const newSale = await res.json();
+    setSales([...sales, newSale]);
+    setForm({
+      fullName: '', phone: '', email: '', interestCar: '',
+      paymentMethod: 'Μετρητά', purchasedCar: '', mileage: 0,
+      fuelType: 'Βενζίνη', purchaseValue: 0, workDone: '',
+      profit: 0, garageReturn: 'Όχι', date: todayStr,
+    });
+  };
+
+  const totalProfit = sales.reduce((acc, curr) => acc + curr.profit, 0);
+  const totalValue = sales.reduce((acc, curr) => acc + curr.purchaseValue, 0);
+
+  return (
+    <main className="min-h-screen bg-gray-50 p-8 text-gray-900">
+      <div className="max-w-6xl mx-auto space-y-8">
+        
+        {/* Header & Dashboard */}
+        <header className="flex flex-col md:flex-row justify-between items-center bg-white p-6 rounded-xl shadow-sm border gap-4">
+          <div>
+            <h1 className="text-2xl font-bold text-blue-600">Avis Sales CRM</h1>
+            <p className="text-sm text-gray-500">Τοπικό σύστημα διαχείρισης πωλήσεων</p>
+          </div>
+          
+          <div className="flex flex-wrap items-center gap-4">
+            <div className="bg-blue-50 p-3 rounded-lg border border-blue-100 text-right">
+              <p className="text-xs text-blue-600 font-medium">Συνολικό Κέρδος</p>
+              <p className="text-lg font-bold">€{totalProfit.toLocaleString()}</p>
+            </div>
+            <div className="bg-green-50 p-3 rounded-lg border border-green-100 text-right">
+              <p className="text-xs text-green-600 font-medium">Συνολική Αξία</p>
+              <p className="text-lg font-bold">€{totalValue.toLocaleString()}</p>
+            </div>
+            
+            {/* Κουμπιά Πλοήγησης */}
+            <div className="flex gap-2">
+              <Link
+                href="/reports"
+                className="bg-purple-600 text-white px-4 py-3 rounded-lg text-sm font-semibold hover:bg-purple-700 transition flex items-center gap-2 shadow-sm"
+              >
+                📊 Reports
+              </Link>
+              <Link
+                href="/history"
+                className="bg-blue-600 text-white px-4 py-3 rounded-lg text-sm font-semibold hover:bg-blue-700 transition flex items-center gap-2 shadow-sm"
+              >
+                📜 Προβολή Ιστορικού
+              </Link>
+            </div>
+          </div>
+        </header>
+
+        {/* AI Smart Paste Section */}
+        <section className="bg-purple-50 p-6 rounded-xl border border-purple-200 shadow-sm">
+          <h3 className="font-bold text-purple-900 mb-2">✨ AI Smart Paste</h3>
+          <textarea
+            className="w-full p-2 border rounded-md bg-white text-sm"
+            rows={2}
+            placeholder="Επικόλλησε σημειώσεις (π.χ. Όνομα: Γιάννης, αυτοκίνητο: i20, κέρδος: 1200, τηλ: 6912345678)..."
+            value={note}
+            onChange={(e) => setNote(e.target.value)}
+          />
+          <button 
+            type="button"
+            onClick={handleAiParse}
+            className="mt-2 bg-purple-600 text-white px-4 py-2 rounded-md text-sm font-semibold hover:bg-purple-700 transition"
+          >
+            Ανάλυση με AI
+          </button>
+        </section>
+
+        {/* Form */}
+        <section className="bg-white p-6 rounded-xl shadow-sm border">
+          <h2 className="text-lg font-semibold mb-4 text-gray-800">Νέα Καταχώριση Πώλησης</h2>
+          <form onSubmit={handleSubmit} className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            
+            {/* Επιλογή Ημερομηνίας (Προσθήκη) */}
+            <div className="flex flex-col space-y-1 md:col-span-3 bg-gray-50 p-3 rounded-md border">
+              <label className="text-xs font-semibold text-gray-600">Ημερομηνία Πώλησης</label>
+              <input 
+                type="date" 
+                value={form.date} 
+                onChange={(e) => setForm({ ...form, date: e.target.value })} 
+                className="border p-2 rounded-md bg-white" 
+                required 
+              />
+            </div>
+
+            <input type="text" placeholder="Ονοματεπώνυμο Πελάτη" value={form.fullName} onChange={(e) => setForm({ ...form, fullName: e.target.value })} required className="border p-2 rounded-md" />
+            <input type="text" placeholder="Τηλέφωνο" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} className="border p-2 rounded-md" />
+            <input type="email" placeholder="Email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="border p-2 rounded-md" />
+            <input type="text" placeholder="Αυτοκίνητο Ενδιαφέροντος" value={form.interestCar} onChange={(e) => setForm({ ...form, interestCar: e.target.value })} className="border p-2 rounded-md" />
+            
+            <select value={form.paymentMethod} onChange={(e) => setForm({ ...form, paymentMethod: e.target.value as any })} className="border p-2 rounded-md bg-white">
+              <option value="Μετρητά">Μετρητά</option>
+              <option value="Δάνειο">Δάνειο</option>
+            </select>
+            
+            <input type="text" placeholder="Αυτοκίνητο που αγόρασε" value={form.purchasedCar} onChange={(e) => setForm({ ...form, purchasedCar: e.target.value })} className="border p-2 rounded-md" />
+            <input type="number" placeholder="Χιλιόμετρα" value={form.mileage || ''} onChange={(e) => setForm({ ...form, mileage: Number(e.target.value) })} className="border p-2 rounded-md" />
+            
+            <select value={form.fuelType} onChange={(e) => setForm({ ...form, fuelType: e.target.value as any })} className="border p-2 rounded-md bg-white">
+              <option value="Βενζίνη">Βενζίνη</option>
+              <option value="Diesel">Diesel</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="Electric">Electric</option>
+            </select>
+            
+            <input type="number" placeholder="Αξία Αγοράς (€)" value={form.purchaseValue || ''} onChange={(e) => setForm({ ...form, purchaseValue: Number(e.target.value) })} className="border p-2 rounded-md" />
+            <input type="text" placeholder="Εργασίες πριν την παραλαβή" value={form.workDone} onChange={(e) => setForm({ ...form, workDone: e.target.value })} className="border p-2 rounded-md" />
+            <input type="number" placeholder="Κέρδος στα ταμεία (€)" value={form.profit || ''} onChange={(e) => setForm({ ...form, profit: Number(e.target.value) })} className="border p-2 rounded-md" />
+            
+            <div className="flex items-center gap-2 border p-2 rounded-md bg-gray-50">
+              <span className="text-sm text-gray-600">Επιστροφή συνεργείο:</span>
+              <select value={form.garageReturn} onChange={(e) => setForm({ ...form, garageReturn: e.target.value as any })} className="border p-1 rounded-md bg-white">
+                <option value="Όχι">Όχι</option>
+                <option value="Ναι">Ναι</option>
+              </select>
+            </div>
+            
+            <div className="md:col-span-3">
+              <button type="submit" className="w-full bg-blue-600 text-white p-3 rounded-md font-semibold hover:bg-blue-700 transition">Αποθήκευση Πώλησης</button>
+            </div>
+          </form>
+        </section>
+
+      </div>
+    </main>
+  );
+}

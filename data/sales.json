@@ -1,0 +1,18 @@
+[
+  {
+    "fullName": "Κωνσταντίνος Δημητρίου",
+    "phone": "6981234567",
+    "email": "k.dimitriou@gmail.com",
+    "interestCar": "i20",
+    "paymentMethod": "Δάνειο",
+    "purchasedCar": "Yaris Hybrid",
+    "mileage": 32000,
+    "fuelType": "Hybrid",
+    "purchaseValue": 17500,
+    "workDone": "Αλλαγή τακάκια",
+    "profit": 1500,
+    "garageReturn": "Όχι",
+    "id": "1787218350466",
+    "date": "2026-08-20"
+  }
+]
