@@ -32,6 +32,7 @@ export default function HistoryPage() {
       interestCar: formData.get('interestCar'),
       profit: Number(formData.get('profit')),
       workDone: formData.get('workDone'),
+      garageReturn: formData.get('garageReturn'), // Προσθήκη του πεδίου συνεργείου
     };
 
     try {
@@ -240,9 +241,22 @@ export default function HistoryPage() {
                 </div>
               </div>
 
-              <div>
-                <label className="text-xs font-semibold text-gray-600">Εργασίες Συνεργείου</label>
-                <textarea name="workDone" defaultValue={selectedSale.workDone} rows={3} className="w-full p-2.5 border rounded-lg text-sm mt-1" />
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label className="text-xs font-semibold text-gray-600">Εργασίες Συνεργείου</label>
+                  <textarea name="workDone" defaultValue={selectedSale.workDone} rows={3} className="w-full p-2.5 border rounded-lg text-sm mt-1" />
+                </div>
+                <div>
+                  <label className="text-xs font-semibold text-gray-600">Επιστροφή στο Συνεργείο</label>
+                  <select 
+                    name="garageReturn" 
+                    defaultValue={selectedSale.garageReturn || 'Όχι'} 
+                    className="w-full p-2.5 border rounded-lg text-sm mt-1 bg-white font-medium"
+                  >
+                    <option value="Όχι">Όχι</option>
+                    <option value="Ναι">Ναι</option>
+                  </select>
+                </div>
               </div>
 
               <div className="flex justify-between items-center pt-4 border-t">
