@@ -1,14 +1,18 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Sale } from '@/types/sale';
 import Link from 'next/link';
 
 export default function Home() {
   const [sales, setSales] = useState<Sale[]>([]);
+  const [cars, setCars] = useState<string[]>([]);
   const [note, setNote] = useState('');
   
-  // Ημερομηνία σήμερα ως default format YYYY-MM-DD
+  // States για τα custom dropdowns
+  const [activeDropdown, setActiveDropdown] = useState<'interest' | 'purchased' | null>(null);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
   const todayStr = new Date('2026-08-20').toISOString().split('T')[0];
 
   const [form, setForm] = useState({
@@ -24,17 +28,30 @@ export default function Home() {
     workDone: '',
     profit: 0,
     garageReturn: 'Όχι' as 'Ναι' | 'Όχι',
-    date: todayStr, // <-- Προσθήκη πεδίου ημερομηνίας
+    date: todayStr,
   });
 
-  // Φόρτωση δεδομένων
   useEffect(() => {
     fetch('/api/sales')
       .then((res) => res.json())
-      .then((data) => setSales(data));
+      .then((data) => setSales(data))
+      .catch((err) => console.log('Error loading sales:', err));
+
+    fetch('/api/cars')
+      .then((res) => res.json())
+      .then((data) => setCars(data))
+      .catch((err) => console.log('Error loading cars:', err));
+
+    // Κλείσιμο του dropdown αν ο χρήστης κάνει κλικ εκτός αυτού
+    const handleClickOutside = (event: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setActiveDropdown(null);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // AI Smart Paste Logic
   const handleAiParse = async () => {
     const res = await fetch('/api/ai-parse', {
       method: 'POST',
@@ -68,8 +85,16 @@ export default function Home() {
   const totalProfit = sales.reduce((acc, curr) => acc + curr.profit, 0);
   const totalValue = sales.reduce((acc, curr) => acc + curr.purchaseValue, 0);
 
+  // Φιλτράρισμα αυτοκινήτων βάσει αυτού που γράφει ο χρήστης
+  const filteredInterestCars = cars.filter(c => 
+    c.toLowerCase().includes(form.interestCar.toLowerCase())
+  );
+  const filteredPurchasedCars = cars.filter(c => 
+    c.toLowerCase().includes(form.purchasedCar.toLowerCase())
+  );
+
   return (
-    <main className="min-h-screen bg-gray-50 p-8 text-gray-900">
+    <main className="min-h-screen bg-gray-50 p-8 text-gray-900" ref={dropdownRef}>
       <div className="max-w-6xl mx-auto space-y-8">
         
         {/* Header & Dashboard */}
@@ -89,7 +114,6 @@ export default function Home() {
               <p className="text-lg font-bold">€{totalValue.toLocaleString()}</p>
             </div>
             
-            {/* Κουμπιά Πλοήγησης */}
             <div className="flex gap-2">
               <Link
                 href="/reports"
@@ -126,12 +150,12 @@ export default function Home() {
           </button>
         </section>
 
-        {/* Form */}
+        {/* Form Section */}
         <section className="bg-white p-6 rounded-xl shadow-sm border">
           <h2 className="text-lg font-semibold mb-4 text-gray-800">Νέα Καταχώριση Πώλησης</h2>
+
           <form onSubmit={handleSubmit} className="grid grid-cols-1 md:grid-cols-3 gap-4">
             
-            {/* Επιλογή Ημερομηνίας (Προσθήκη) */}
             <div className="flex flex-col space-y-1 md:col-span-3 bg-gray-50 p-3 rounded-md border">
               <label className="text-xs font-semibold text-gray-600">Ημερομηνία Πώλησης</label>
               <input 
@@ -146,14 +170,74 @@ export default function Home() {
             <input type="text" placeholder="Ονοματεπώνυμο Πελάτη" value={form.fullName} onChange={(e) => setForm({ ...form, fullName: e.target.value })} required className="border p-2 rounded-md" />
             <input type="text" placeholder="Τηλέφωνο" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} className="border p-2 rounded-md" />
             <input type="email" placeholder="Email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="border p-2 rounded-md" />
-            <input type="text" placeholder="Αυτοκίνητο Ενδιαφέροντος" value={form.interestCar} onChange={(e) => setForm({ ...form, interestCar: e.target.value })} className="border p-2 rounded-md" />
+            
+            {/* Custom Autocomplete: Αυτοκίνητο Ενδιαφέροντος */}
+            <div className="relative">
+              <input 
+                type="text" 
+                placeholder="Αυτοκίνητο Ενδιαφέροντος" 
+                value={form.interestCar} 
+                onFocus={() => setActiveDropdown('interest')}
+                onChange={(e) => {
+                  setForm({ ...form, interestCar: e.target.value });
+                  setActiveDropdown('interest');
+                }} 
+                className="border p-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-blue-500" 
+              />
+              {activeDropdown === 'interest' && filteredInterestCars.length > 0 && (
+                <ul className="absolute z-50 left-0 right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-xl max-h-60 overflow-y-auto">
+                  {filteredInterestCars.map((car, idx) => (
+                    <li
+                      key={idx}
+                      onClick={() => {
+                        setForm({ ...form, interestCar: car });
+                        setActiveDropdown(null);
+                      }}
+                      className="px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-blue-600 cursor-pointer border-b border-gray-50 last:border-none transition"
+                    >
+                      {car}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
             
             <select value={form.paymentMethod} onChange={(e) => setForm({ ...form, paymentMethod: e.target.value as any })} className="border p-2 rounded-md bg-white">
               <option value="Μετρητά">Μετρητά</option>
               <option value="Δάνειο">Δάνειο</option>
             </select>
             
-            <input type="text" placeholder="Αυτοκίνητο που αγόρασε" value={form.purchasedCar} onChange={(e) => setForm({ ...form, purchasedCar: e.target.value })} className="border p-2 rounded-md" />
+            {/* Custom Autocomplete: Αυτοκίνητο που αγόρασε */}
+            <div className="relative">
+              <input 
+                type="text" 
+                placeholder="Αυτοκίνητο που αγόρασε" 
+                value={form.purchasedCar} 
+                onFocus={() => setActiveDropdown('purchased')}
+                onChange={(e) => {
+                  setForm({ ...form, purchasedCar: e.target.value });
+                  setActiveDropdown('purchased');
+                }} 
+                className="border p-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-blue-500" 
+              />
+              {activeDropdown === 'purchased' && filteredPurchasedCars.length > 0 && (
+                <ul className="absolute z-50 left-0 right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-xl max-h-60 overflow-y-auto">
+                  {filteredPurchasedCars.map((car, idx) => (
+                    <li
+                      key={idx}
+                      onClick={() => {
+                        setForm({ ...form, purchasedCar: car });
+                        setActiveDropdown(null);
+                      }}
+                      className="px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-blue-600 cursor-pointer border-b border-gray-50 last:border-none transition"
+                    >
+                      {car}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+
             <input type="number" placeholder="Χιλιόμετρα" value={form.mileage || ''} onChange={(e) => setForm({ ...form, mileage: Number(e.target.value) })} className="border p-2 rounded-md" />
             
             <select value={form.fuelType} onChange={(e) => setForm({ ...form, fuelType: e.target.value as any })} className="border p-2 rounded-md bg-white">
