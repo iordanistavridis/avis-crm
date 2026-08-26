@@ -16,11 +16,11 @@ export default function ReportsPage() {
       .then((data) => setSales(data));
   }, []);
 
-  // Λογική φιλτραρίσματος βάσει ημερομηνίας
+  // Λογική φιλτραρίσματος βάσει πραγματικής ημερομηνίας
   const filteredSales = sales.filter((s) => {
     if (filter === 'all') return true;
     const sDate = s.date ? new Date(s.date) : new Date();
-    const now = new Date('2026-08-20');
+    const now = new Date(); // Χρήση της τρέχουσας ημερομηνίας συστήματος
 
     if (filter === 'daily') return sDate.toDateString() === now.toDateString();
     if (filter === 'weekly') return (now.getTime() - sDate.getTime()) / (1000 * 3600 * 24) <= 7;
@@ -104,7 +104,7 @@ export default function ReportsPage() {
           </div>
         </div>
 
-        {/* Charts Section (Γραφήματα/Μπάρες Κατανομής) */}
+        {/* Charts Section */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           
           {/* 1. Τρόποι Πληρωμής */}
