@@ -1,0 +1,3066 @@
+[
+  {
+    "id": 1,
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Polo"
+  },
+  {
+    "id": 2,
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Golf"
+  },
+  {
+    "id": 3,
+    "brand": "Volkswagen",
+    "model": "T-Cross",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen T-Cross"
+  },
+  {
+    "id": 4,
+    "brand": "Volkswagen",
+    "model": "Taigo",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Taigo"
+  },
+  {
+    "id": 5,
+    "brand": "Volkswagen",
+    "model": "T-Roc",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen T-Roc"
+  },
+  {
+    "id": 6,
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Tiguan"
+  },
+  {
+    "id": 7,
+    "brand": "Volkswagen",
+    "model": "Touareg",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Touareg"
+  },
+  {
+    "id": 8,
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Passat"
+  },
+  {
+    "id": 9,
+    "brand": "Volkswagen",
+    "model": "Arteon",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Arteon"
+  },
+  {
+    "id": 10,
+    "brand": "Volkswagen",
+    "model": "up!",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen up!"
+  },
+  {
+    "id": 11,
+    "brand": "Volkswagen",
+    "model": "Caddy",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Caddy"
+  },
+  {
+    "id": 12,
+    "brand": "Volkswagen",
+    "model": "Multivan/Transporter",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen Multivan/Transporter"
+  },
+  {
+    "id": 13,
+    "brand": "Volkswagen",
+    "model": "ID.3",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen ID.3"
+  },
+  {
+    "id": 14,
+    "brand": "Volkswagen",
+    "model": "ID.4",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen ID.4"
+  },
+  {
+    "id": 15,
+    "brand": "Volkswagen",
+    "model": "ID.5",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen ID.5"
+  },
+  {
+    "id": 16,
+    "brand": "Volkswagen",
+    "model": "ID.7",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen ID.7"
+  },
+  {
+    "id": 17,
+    "brand": "Volkswagen",
+    "model": "ID. Buzz",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Volkswagen ID. Buzz"
+  },
+  {
+    "id": 18,
+    "brand": "Škoda",
+    "model": "Fabia",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Fabia"
+  },
+  {
+    "id": 19,
+    "brand": "Škoda",
+    "model": "Scala",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Scala"
+  },
+  {
+    "id": 20,
+    "brand": "Škoda",
+    "model": "Kamiq",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Kamiq"
+  },
+  {
+    "id": 21,
+    "brand": "Škoda",
+    "model": "Karoq",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Karoq"
+  },
+  {
+    "id": 22,
+    "brand": "Škoda",
+    "model": "Kodiaq",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Kodiaq"
+  },
+  {
+    "id": 23,
+    "brand": "Škoda",
+    "model": "Octavia",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Octavia"
+  },
+  {
+    "id": 24,
+    "brand": "Škoda",
+    "model": "Superb",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Superb"
+  },
+  {
+    "id": 25,
+    "brand": "Škoda",
+    "model": "Enyaq",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Enyaq"
+  },
+  {
+    "id": 26,
+    "brand": "Škoda",
+    "model": "Elroq",
+    "group": "Volkswagen Group",
+    "country": "Τσεχία",
+    "displayName": "Škoda Elroq"
+  },
+  {
+    "id": 27,
+    "brand": "SEAT",
+    "model": "Ibiza",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "SEAT Ibiza"
+  },
+  {
+    "id": 28,
+    "brand": "SEAT",
+    "model": "Arona",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "SEAT Arona"
+  },
+  {
+    "id": 29,
+    "brand": "SEAT",
+    "model": "Leon",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "SEAT Leon"
+  },
+  {
+    "id": 30,
+    "brand": "SEAT",
+    "model": "Ateca",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "SEAT Ateca"
+  },
+  {
+    "id": 31,
+    "brand": "SEAT",
+    "model": "Tarraco",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "SEAT Tarraco"
+  },
+  {
+    "id": 32,
+    "brand": "Cupra",
+    "model": "Formentor",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "Cupra Formentor"
+  },
+  {
+    "id": 33,
+    "brand": "Cupra",
+    "model": "Leon",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "Cupra Leon"
+  },
+  {
+    "id": 34,
+    "brand": "Cupra",
+    "model": "Ateca",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "Cupra Ateca"
+  },
+  {
+    "id": 35,
+    "brand": "Cupra",
+    "model": "Terramar",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "Cupra Terramar"
+  },
+  {
+    "id": 36,
+    "brand": "Cupra",
+    "model": "Born",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "Cupra Born"
+  },
+  {
+    "id": 37,
+    "brand": "Cupra",
+    "model": "Tavascan",
+    "group": "Volkswagen Group",
+    "country": "Ισπανία",
+    "displayName": "Cupra Tavascan"
+  },
+  {
+    "id": 38,
+    "brand": "Audi",
+    "model": "A1",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi A1"
+  },
+  {
+    "id": 39,
+    "brand": "Audi",
+    "model": "A3",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi A3"
+  },
+  {
+    "id": 40,
+    "brand": "Audi",
+    "model": "A4/A5",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi A4/A5"
+  },
+  {
+    "id": 41,
+    "brand": "Audi",
+    "model": "A6/A7",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi A6/A7"
+  },
+  {
+    "id": 42,
+    "brand": "Audi",
+    "model": "A8",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi A8"
+  },
+  {
+    "id": 43,
+    "brand": "Audi",
+    "model": "Q2",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q2"
+  },
+  {
+    "id": 44,
+    "brand": "Audi",
+    "model": "Q3",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q3"
+  },
+  {
+    "id": 45,
+    "brand": "Audi",
+    "model": "Q4 e-tron",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q4 e-tron"
+  },
+  {
+    "id": 46,
+    "brand": "Audi",
+    "model": "Q5",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q5"
+  },
+  {
+    "id": 47,
+    "brand": "Audi",
+    "model": "Q6 e-tron",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q6 e-tron"
+  },
+  {
+    "id": 48,
+    "brand": "Audi",
+    "model": "Q7",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q7"
+  },
+  {
+    "id": 49,
+    "brand": "Audi",
+    "model": "Q8",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q8"
+  },
+  {
+    "id": 50,
+    "brand": "Audi",
+    "model": "Q8 e-tron",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi Q8 e-tron"
+  },
+  {
+    "id": 51,
+    "brand": "Audi",
+    "model": "e-tron GT",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi e-tron GT"
+  },
+  {
+    "id": 52,
+    "brand": "Audi",
+    "model": "TT (μέχρι 2023)",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi TT (μέχρι 2023)"
+  },
+  {
+    "id": 53,
+    "brand": "Audi",
+    "model": "R8 (μέχρι 2023)",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Audi R8 (μέχρι 2023)"
+  },
+  {
+    "id": 54,
+    "brand": "Porsche",
+    "model": "911",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Porsche 911"
+  },
+  {
+    "id": 55,
+    "brand": "Porsche",
+    "model": "718 Boxster/Cayman",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Porsche 718 Boxster/Cayman"
+  },
+  {
+    "id": 56,
+    "brand": "Porsche",
+    "model": "Panamera",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Porsche Panamera"
+  },
+  {
+    "id": 57,
+    "brand": "Porsche",
+    "model": "Macan",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Porsche Macan"
+  },
+  {
+    "id": 58,
+    "brand": "Porsche",
+    "model": "Cayenne",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Porsche Cayenne"
+  },
+  {
+    "id": 59,
+    "brand": "Porsche",
+    "model": "Taycan",
+    "group": "Volkswagen Group",
+    "country": "Γερμανία",
+    "displayName": "Porsche Taycan"
+  },
+  {
+    "id": 60,
+    "brand": "Bentley",
+    "model": "Continental GT",
+    "group": "Volkswagen Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Bentley Continental GT"
+  },
+  {
+    "id": 61,
+    "brand": "Bentley",
+    "model": "Flying Spur",
+    "group": "Volkswagen Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Bentley Flying Spur"
+  },
+  {
+    "id": 62,
+    "brand": "Bentley",
+    "model": "Bentayga",
+    "group": "Volkswagen Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Bentley Bentayga"
+  },
+  {
+    "id": 63,
+    "brand": "Lamborghini",
+    "model": "Huracán/Temerario",
+    "group": "Volkswagen Group",
+    "country": "Ιταλία",
+    "displayName": "Lamborghini Huracán/Temerario"
+  },
+  {
+    "id": 64,
+    "brand": "Lamborghini",
+    "model": "Urus",
+    "group": "Volkswagen Group",
+    "country": "Ιταλία",
+    "displayName": "Lamborghini Urus"
+  },
+  {
+    "id": 65,
+    "brand": "Lamborghini",
+    "model": "Revuelto",
+    "group": "Volkswagen Group",
+    "country": "Ιταλία",
+    "displayName": "Lamborghini Revuelto"
+  },
+  {
+    "id": 66,
+    "brand": "Bugatti",
+    "model": "Chiron (μέχρι 2022)",
+    "group": "Volkswagen Group",
+    "country": "Γαλλία",
+    "displayName": "Bugatti Chiron (μέχρι 2022)"
+  },
+  {
+    "id": 67,
+    "brand": "Bugatti",
+    "model": "Tourbillon",
+    "group": "Volkswagen Group",
+    "country": "Γαλλία",
+    "displayName": "Bugatti Tourbillon"
+  },
+  {
+    "id": 68,
+    "brand": "Peugeot",
+    "model": "208",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 208"
+  },
+  {
+    "id": 69,
+    "brand": "Peugeot",
+    "model": "2008",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 2008"
+  },
+  {
+    "id": 70,
+    "brand": "Peugeot",
+    "model": "308",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 308"
+  },
+  {
+    "id": 71,
+    "brand": "Peugeot",
+    "model": "408",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 408"
+  },
+  {
+    "id": 72,
+    "brand": "Peugeot",
+    "model": "3008",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 3008"
+  },
+  {
+    "id": 73,
+    "brand": "Peugeot",
+    "model": "5008",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 5008"
+  },
+  {
+    "id": 74,
+    "brand": "Peugeot",
+    "model": "508",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot 508"
+  },
+  {
+    "id": 75,
+    "brand": "Peugeot",
+    "model": "Partner",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Peugeot Partner"
+  },
+  {
+    "id": 76,
+    "brand": "Citroën",
+    "model": "Ami",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën Ami"
+  },
+  {
+    "id": 77,
+    "brand": "Citroën",
+    "model": "C3",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën C3"
+  },
+  {
+    "id": 78,
+    "brand": "Citroën",
+    "model": "C3 Aircross",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën C3 Aircross"
+  },
+  {
+    "id": 79,
+    "brand": "Citroën",
+    "model": "C4",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën C4"
+  },
+  {
+    "id": 80,
+    "brand": "Citroën",
+    "model": "C4 X",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën C4 X"
+  },
+  {
+    "id": 81,
+    "brand": "Citroën",
+    "model": "C5 Aircross",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën C5 Aircross"
+  },
+  {
+    "id": 82,
+    "brand": "Citroën",
+    "model": "C5 X",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën C5 X"
+  },
+  {
+    "id": 83,
+    "brand": "Citroën",
+    "model": "Berlingo",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "Citroën Berlingo"
+  },
+  {
+    "id": 84,
+    "brand": "Opel/Vauxhall",
+    "model": "Corsa",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Corsa"
+  },
+  {
+    "id": 85,
+    "brand": "Opel/Vauxhall",
+    "model": "Astra",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Astra"
+  },
+  {
+    "id": 86,
+    "brand": "Opel/Vauxhall",
+    "model": "Mokka",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Mokka"
+  },
+  {
+    "id": 87,
+    "brand": "Opel/Vauxhall",
+    "model": "Crossland",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Crossland"
+  },
+  {
+    "id": 88,
+    "brand": "Opel/Vauxhall",
+    "model": "Grandland",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Grandland"
+  },
+  {
+    "id": 89,
+    "brand": "Opel/Vauxhall",
+    "model": "Combo",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Combo"
+  },
+  {
+    "id": 90,
+    "brand": "Opel/Vauxhall",
+    "model": "Frontera",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Frontera"
+  },
+  {
+    "id": 91,
+    "brand": "Opel/Vauxhall",
+    "model": "Insignia (μέχρι 2022)",
+    "group": "Stellantis",
+    "country": "Γερμανία",
+    "displayName": "Opel/Vauxhall Insignia (μέχρι 2022)"
+  },
+  {
+    "id": 92,
+    "brand": "Fiat",
+    "model": "Panda",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Fiat Panda"
+  },
+  {
+    "id": 93,
+    "brand": "Fiat",
+    "model": "Grande Panda",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Fiat Grande Panda"
+  },
+  {
+    "id": 94,
+    "brand": "Fiat",
+    "model": "500",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Fiat 500"
+  },
+  {
+    "id": 95,
+    "brand": "Fiat",
+    "model": "500e",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Fiat 500e"
+  },
+  {
+    "id": 96,
+    "brand": "Fiat",
+    "model": "600",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Fiat 600"
+  },
+  {
+    "id": 97,
+    "brand": "Fiat",
+    "model": "Tipo",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Fiat Tipo"
+  },
+  {
+    "id": 98,
+    "brand": "Alfa Romeo",
+    "model": "Giulia",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Alfa Romeo Giulia"
+  },
+  {
+    "id": 99,
+    "brand": "Alfa Romeo",
+    "model": "Stelvio",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Alfa Romeo Stelvio"
+  },
+  {
+    "id": 100,
+    "brand": "Alfa Romeo",
+    "model": "Tonale",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Alfa Romeo Tonale"
+  },
+  {
+    "id": 101,
+    "brand": "Alfa Romeo",
+    "model": "Junior",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Alfa Romeo Junior"
+  },
+  {
+    "id": 102,
+    "brand": "Lancia",
+    "model": "Ypsilon",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Lancia Ypsilon"
+  },
+  {
+    "id": 103,
+    "brand": "Jeep",
+    "model": "Renegade",
+    "group": "Stellantis",
+    "country": "ΗΠΑ",
+    "displayName": "Jeep Renegade"
+  },
+  {
+    "id": 104,
+    "brand": "Jeep",
+    "model": "Compass",
+    "group": "Stellantis",
+    "country": "ΗΠΑ",
+    "displayName": "Jeep Compass"
+  },
+  {
+    "id": 105,
+    "brand": "Jeep",
+    "model": "Avenger",
+    "group": "Stellantis",
+    "country": "ΗΠΑ",
+    "displayName": "Jeep Avenger"
+  },
+  {
+    "id": 106,
+    "brand": "Jeep",
+    "model": "Wrangler",
+    "group": "Stellantis",
+    "country": "ΗΠΑ",
+    "displayName": "Jeep Wrangler"
+  },
+  {
+    "id": 107,
+    "brand": "Jeep",
+    "model": "Grand Cherokee",
+    "group": "Stellantis",
+    "country": "ΗΠΑ",
+    "displayName": "Jeep Grand Cherokee"
+  },
+  {
+    "id": 108,
+    "brand": "DS Automobiles",
+    "model": "DS 3",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "DS Automobiles DS 3"
+  },
+  {
+    "id": 109,
+    "brand": "DS Automobiles",
+    "model": "DS 4",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "DS Automobiles DS 4"
+  },
+  {
+    "id": 110,
+    "brand": "DS Automobiles",
+    "model": "DS 7",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "DS Automobiles DS 7"
+  },
+  {
+    "id": 111,
+    "brand": "DS Automobiles",
+    "model": "DS 9",
+    "group": "Stellantis",
+    "country": "Γαλλία",
+    "displayName": "DS Automobiles DS 9"
+  },
+  {
+    "id": 112,
+    "brand": "Maserati",
+    "model": "Grecale",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati Grecale"
+  },
+  {
+    "id": 113,
+    "brand": "Maserati",
+    "model": "GranTurismo",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati GranTurismo"
+  },
+  {
+    "id": 114,
+    "brand": "Maserati",
+    "model": "GranCabrio",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati GranCabrio"
+  },
+  {
+    "id": 115,
+    "brand": "Maserati",
+    "model": "MC20",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati MC20"
+  },
+  {
+    "id": 116,
+    "brand": "Maserati",
+    "model": "Ghibli (μέχρι 2023)",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati Ghibli (μέχρι 2023)"
+  },
+  {
+    "id": 117,
+    "brand": "Maserati",
+    "model": "Quattroporte (μέχρι 2023)",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati Quattroporte (μέχρι 2023)"
+  },
+  {
+    "id": 118,
+    "brand": "Maserati",
+    "model": "Levante (μέχρι 2023)",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Maserati Levante (μέχρι 2023)"
+  },
+  {
+    "id": 119,
+    "brand": "Abarth",
+    "model": "500e",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Abarth 500e"
+  },
+  {
+    "id": 120,
+    "brand": "Abarth",
+    "model": "600e",
+    "group": "Stellantis",
+    "country": "Ιταλία",
+    "displayName": "Abarth 600e"
+  },
+  {
+    "id": 121,
+    "brand": "Renault",
+    "model": "Twingo",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Twingo"
+  },
+  {
+    "id": 122,
+    "brand": "Renault",
+    "model": "Clio",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Clio"
+  },
+  {
+    "id": 123,
+    "brand": "Renault",
+    "model": "Captur",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Captur"
+  },
+  {
+    "id": 124,
+    "brand": "Renault",
+    "model": "Megane",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Megane"
+  },
+  {
+    "id": 125,
+    "brand": "Renault",
+    "model": "Austral",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Austral"
+  },
+  {
+    "id": 126,
+    "brand": "Renault",
+    "model": "Espace",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Espace"
+  },
+  {
+    "id": 127,
+    "brand": "Renault",
+    "model": "Scenic",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Scenic"
+  },
+  {
+    "id": 128,
+    "brand": "Renault",
+    "model": "Arkana",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Arkana"
+  },
+  {
+    "id": 129,
+    "brand": "Renault",
+    "model": "Kangoo",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault Kangoo"
+  },
+  {
+    "id": 130,
+    "brand": "Renault",
+    "model": "R5",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault R5"
+  },
+  {
+    "id": 131,
+    "brand": "Renault",
+    "model": "R4",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Renault R4"
+  },
+  {
+    "id": 132,
+    "brand": "Dacia",
+    "model": "Sandero",
+    "group": "Renault Group",
+    "country": "Ρουμανία",
+    "displayName": "Dacia Sandero"
+  },
+  {
+    "id": 133,
+    "brand": "Dacia",
+    "model": "Duster",
+    "group": "Renault Group",
+    "country": "Ρουμανία",
+    "displayName": "Dacia Duster"
+  },
+  {
+    "id": 134,
+    "brand": "Dacia",
+    "model": "Jogger",
+    "group": "Renault Group",
+    "country": "Ρουμανία",
+    "displayName": "Dacia Jogger"
+  },
+  {
+    "id": 135,
+    "brand": "Dacia",
+    "model": "Spring",
+    "group": "Renault Group",
+    "country": "Ρουμανία",
+    "displayName": "Dacia Spring"
+  },
+  {
+    "id": 136,
+    "brand": "Dacia",
+    "model": "Bigster",
+    "group": "Renault Group",
+    "country": "Ρουμανία",
+    "displayName": "Dacia Bigster"
+  },
+  {
+    "id": 137,
+    "brand": "Alpine",
+    "model": "A110",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Alpine A110"
+  },
+  {
+    "id": 138,
+    "brand": "Alpine",
+    "model": "A290",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Alpine A290"
+  },
+  {
+    "id": 139,
+    "brand": "Alpine",
+    "model": "A390",
+    "group": "Renault Group",
+    "country": "Γαλλία",
+    "displayName": "Alpine A390"
+  },
+  {
+    "id": 140,
+    "brand": "Toyota",
+    "model": "Aygo X",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Aygo X"
+  },
+  {
+    "id": 141,
+    "brand": "Toyota",
+    "model": "Yaris",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Yaris"
+  },
+  {
+    "id": 142,
+    "brand": "Toyota",
+    "model": "Yaris Cross",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Yaris Cross"
+  },
+  {
+    "id": 143,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Corolla"
+  },
+  {
+    "id": 144,
+    "brand": "Toyota",
+    "model": "C-HR",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota C-HR"
+  },
+  {
+    "id": 145,
+    "brand": "Toyota",
+    "model": "RAV4",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota RAV4"
+  },
+  {
+    "id": 146,
+    "brand": "Toyota",
+    "model": "Camry",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Camry"
+  },
+  {
+    "id": 147,
+    "brand": "Toyota",
+    "model": "Highlander",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Highlander"
+  },
+  {
+    "id": 148,
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Land Cruiser"
+  },
+  {
+    "id": 149,
+    "brand": "Toyota",
+    "model": "Prius",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Prius"
+  },
+  {
+    "id": 150,
+    "brand": "Toyota",
+    "model": "bZ4X",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota bZ4X"
+  },
+  {
+    "id": 151,
+    "brand": "Toyota",
+    "model": "Proace",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota Proace"
+  },
+  {
+    "id": 152,
+    "brand": "Toyota",
+    "model": "GR86",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota GR86"
+  },
+  {
+    "id": 153,
+    "brand": "Toyota",
+    "model": "GR Yaris",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota GR Yaris"
+  },
+  {
+    "id": 154,
+    "brand": "Toyota",
+    "model": "GR Corolla",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota GR Corolla"
+  },
+  {
+    "id": 155,
+    "brand": "Toyota",
+    "model": "GR Supra",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Toyota GR Supra"
+  },
+  {
+    "id": 156,
+    "brand": "Lexus",
+    "model": "UX",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus UX"
+  },
+  {
+    "id": 157,
+    "brand": "Lexus",
+    "model": "NX",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus NX"
+  },
+  {
+    "id": 158,
+    "brand": "Lexus",
+    "model": "RX",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus RX"
+  },
+  {
+    "id": 159,
+    "brand": "Lexus",
+    "model": "ES",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus ES"
+  },
+  {
+    "id": 160,
+    "brand": "Lexus",
+    "model": "LS",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus LS"
+  },
+  {
+    "id": 161,
+    "brand": "Lexus",
+    "model": "LC",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus LC"
+  },
+  {
+    "id": 162,
+    "brand": "Lexus",
+    "model": "RC",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus RC"
+  },
+  {
+    "id": 163,
+    "brand": "Lexus",
+    "model": "RZ",
+    "group": "Toyota Group",
+    "country": "Ιαπωνία",
+    "displayName": "Lexus RZ"
+  },
+  {
+    "id": 164,
+    "brand": "BMW",
+    "model": "1 Series",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW 1 Series"
+  },
+  {
+    "id": 165,
+    "brand": "BMW",
+    "model": "2 Series",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW 2 Series"
+  },
+  {
+    "id": 166,
+    "brand": "BMW",
+    "model": "3 Series",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW 3 Series"
+  },
+  {
+    "id": 167,
+    "brand": "BMW",
+    "model": "4 Series",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW 4 Series"
+  },
+  {
+    "id": 168,
+    "brand": "BMW",
+    "model": "5 Series",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW 5 Series"
+  },
+  {
+    "id": 169,
+    "brand": "BMW",
+    "model": "7 Series",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW 7 Series"
+  },
+  {
+    "id": 170,
+    "brand": "BMW",
+    "model": "X1",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X1"
+  },
+  {
+    "id": 171,
+    "brand": "BMW",
+    "model": "X2",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X2"
+  },
+  {
+    "id": 172,
+    "brand": "BMW",
+    "model": "X3",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X3"
+  },
+  {
+    "id": 173,
+    "brand": "BMW",
+    "model": "X4",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X4"
+  },
+  {
+    "id": 174,
+    "brand": "BMW",
+    "model": "X5",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X5"
+  },
+  {
+    "id": 175,
+    "brand": "BMW",
+    "model": "X6",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X6"
+  },
+  {
+    "id": 176,
+    "brand": "BMW",
+    "model": "X7",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW X7"
+  },
+  {
+    "id": 177,
+    "brand": "BMW",
+    "model": "Z4",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW Z4"
+  },
+  {
+    "id": 178,
+    "brand": "BMW",
+    "model": "i4",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW i4"
+  },
+  {
+    "id": 179,
+    "brand": "BMW",
+    "model": "i5",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW i5"
+  },
+  {
+    "id": 180,
+    "brand": "BMW",
+    "model": "i7",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW i7"
+  },
+  {
+    "id": 181,
+    "brand": "BMW",
+    "model": "iX1",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW iX1"
+  },
+  {
+    "id": 182,
+    "brand": "BMW",
+    "model": "iX2",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW iX2"
+  },
+  {
+    "id": 183,
+    "brand": "BMW",
+    "model": "iX3",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW iX3"
+  },
+  {
+    "id": 184,
+    "brand": "BMW",
+    "model": "iX",
+    "group": "BMW Group",
+    "country": "Γερμανία",
+    "displayName": "BMW iX"
+  },
+  {
+    "id": 185,
+    "brand": "Mini",
+    "model": "Cooper",
+    "group": "BMW Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Mini Cooper"
+  },
+  {
+    "id": 186,
+    "brand": "Mini",
+    "model": "Countryman",
+    "group": "BMW Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Mini Countryman"
+  },
+  {
+    "id": 187,
+    "brand": "Mini",
+    "model": "Aceman",
+    "group": "BMW Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Mini Aceman"
+  },
+  {
+    "id": 188,
+    "brand": "Mini",
+    "model": "Convertible",
+    "group": "BMW Group",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Mini Convertible"
+  },
+  {
+    "id": 189,
+    "brand": "Mercedes-Benz",
+    "model": "A-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz A-Class"
+  },
+  {
+    "id": 190,
+    "brand": "Mercedes-Benz",
+    "model": "B-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz B-Class"
+  },
+  {
+    "id": 191,
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz C-Class"
+  },
+  {
+    "id": 192,
+    "brand": "Mercedes-Benz",
+    "model": "E-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz E-Class"
+  },
+  {
+    "id": 193,
+    "brand": "Mercedes-Benz",
+    "model": "S-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz S-Class"
+  },
+  {
+    "id": 194,
+    "brand": "Mercedes-Benz",
+    "model": "CLA",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz CLA"
+  },
+  {
+    "id": 195,
+    "brand": "Mercedes-Benz",
+    "model": "CLE",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz CLE"
+  },
+  {
+    "id": 196,
+    "brand": "Mercedes-Benz",
+    "model": "GLA",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz GLA"
+  },
+  {
+    "id": 197,
+    "brand": "Mercedes-Benz",
+    "model": "GLB",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz GLB"
+  },
+  {
+    "id": 198,
+    "brand": "Mercedes-Benz",
+    "model": "GLC",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz GLC"
+  },
+  {
+    "id": 199,
+    "brand": "Mercedes-Benz",
+    "model": "GLE",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz GLE"
+  },
+  {
+    "id": 200,
+    "brand": "Mercedes-Benz",
+    "model": "GLS",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz GLS"
+  },
+  {
+    "id": 201,
+    "brand": "Mercedes-Benz",
+    "model": "G-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz G-Class"
+  },
+  {
+    "id": 202,
+    "brand": "Mercedes-Benz",
+    "model": "EQA",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz EQA"
+  },
+  {
+    "id": 203,
+    "brand": "Mercedes-Benz",
+    "model": "EQB",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz EQB"
+  },
+  {
+    "id": 204,
+    "brand": "Mercedes-Benz",
+    "model": "EQE",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz EQE"
+  },
+  {
+    "id": 205,
+    "brand": "Mercedes-Benz",
+    "model": "EQS",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz EQS"
+  },
+  {
+    "id": 206,
+    "brand": "Mercedes-Benz",
+    "model": "SL",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz SL"
+  },
+  {
+    "id": 207,
+    "brand": "Mercedes-Benz",
+    "model": "V-Class",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz V-Class"
+  },
+  {
+    "id": 208,
+    "brand": "Mercedes-Benz",
+    "model": "AMG GT",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz AMG GT"
+  },
+  {
+    "id": 209,
+    "brand": "Mercedes-Benz",
+    "model": "CLS (μέχρι 2023)",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία",
+    "displayName": "Mercedes-Benz CLS (μέχρι 2023)"
+  },
+  {
+    "id": 210,
+    "brand": "smart",
+    "model": "#1",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία/Κίνα",
+    "displayName": "smart #1"
+  },
+  {
+    "id": 211,
+    "brand": "smart",
+    "model": "#3",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία/Κίνα",
+    "displayName": "smart #3"
+  },
+  {
+    "id": 212,
+    "brand": "smart",
+    "model": "#5",
+    "group": "Mercedes-Benz Group",
+    "country": "Γερμανία/Κίνα",
+    "displayName": "smart #5"
+  },
+  {
+    "id": 213,
+    "brand": "Hyundai",
+    "model": "i10",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai i10"
+  },
+  {
+    "id": 214,
+    "brand": "Hyundai",
+    "model": "i20",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai i20"
+  },
+  {
+    "id": 215,
+    "brand": "Hyundai",
+    "model": "i30",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai i30"
+  },
+  {
+    "id": 216,
+    "brand": "Hyundai",
+    "model": "Bayon",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai Bayon"
+  },
+  {
+    "id": 217,
+    "brand": "Hyundai",
+    "model": "Kona",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai Kona"
+  },
+  {
+    "id": 218,
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai Tucson"
+  },
+  {
+    "id": 219,
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai Santa Fe"
+  },
+  {
+    "id": 220,
+    "brand": "Hyundai",
+    "model": "IONIQ 5",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai IONIQ 5"
+  },
+  {
+    "id": 221,
+    "brand": "Hyundai",
+    "model": "IONIQ 6",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai IONIQ 6"
+  },
+  {
+    "id": 222,
+    "brand": "Hyundai",
+    "model": "IONIQ 9",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Hyundai IONIQ 9"
+  },
+  {
+    "id": 223,
+    "brand": "Kia",
+    "model": "Picanto",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Picanto"
+  },
+  {
+    "id": 224,
+    "brand": "Kia",
+    "model": "Rio (μέχρι 2023)",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Rio (μέχρι 2023)"
+  },
+  {
+    "id": 225,
+    "brand": "Kia",
+    "model": "Ceed",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Ceed"
+  },
+  {
+    "id": 226,
+    "brand": "Kia",
+    "model": "XCeed",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia XCeed"
+  },
+  {
+    "id": 227,
+    "brand": "Kia",
+    "model": "Stonic",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Stonic"
+  },
+  {
+    "id": 228,
+    "brand": "Kia",
+    "model": "Sportage",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Sportage"
+  },
+  {
+    "id": 229,
+    "brand": "Kia",
+    "model": "Sorento",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Sorento"
+  },
+  {
+    "id": 230,
+    "brand": "Kia",
+    "model": "Niro",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Niro"
+  },
+  {
+    "id": 231,
+    "brand": "Kia",
+    "model": "Seltos",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia Seltos"
+  },
+  {
+    "id": 232,
+    "brand": "Kia",
+    "model": "EV3",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia EV3"
+  },
+  {
+    "id": 233,
+    "brand": "Kia",
+    "model": "EV6",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia EV6"
+  },
+  {
+    "id": 234,
+    "brand": "Kia",
+    "model": "EV9",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Kia EV9"
+  },
+  {
+    "id": 235,
+    "brand": "Genesis",
+    "model": "G70",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Genesis G70"
+  },
+  {
+    "id": 236,
+    "brand": "Genesis",
+    "model": "G80",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Genesis G80"
+  },
+  {
+    "id": 237,
+    "brand": "Genesis",
+    "model": "GV60",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Genesis GV60"
+  },
+  {
+    "id": 238,
+    "brand": "Genesis",
+    "model": "GV70",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Genesis GV70"
+  },
+  {
+    "id": 239,
+    "brand": "Genesis",
+    "model": "GV80",
+    "group": "Hyundai Motor Group",
+    "country": "Ν. Κορέα",
+    "displayName": "Genesis GV80"
+  },
+  {
+    "id": 240,
+    "brand": "Ford",
+    "model": "Puma",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Puma"
+  },
+  {
+    "id": 241,
+    "brand": "Ford",
+    "model": "Focus (μέχρι 2025)",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Focus (μέχρι 2025)"
+  },
+  {
+    "id": 242,
+    "brand": "Ford",
+    "model": "Fiesta (μέχρι 2023)",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Fiesta (μέχρι 2023)"
+  },
+  {
+    "id": 243,
+    "brand": "Ford",
+    "model": "Kuga",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Kuga"
+  },
+  {
+    "id": 244,
+    "brand": "Ford",
+    "model": "Mustang",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Mustang"
+  },
+  {
+    "id": 245,
+    "brand": "Ford",
+    "model": "Mustang Mach-E",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Mustang Mach-E"
+  },
+  {
+    "id": 246,
+    "brand": "Ford",
+    "model": "Explorer (EV)",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Explorer (EV)"
+  },
+  {
+    "id": 247,
+    "brand": "Ford",
+    "model": "Capri (EV)",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Capri (EV)"
+  },
+  {
+    "id": 248,
+    "brand": "Ford",
+    "model": "Tourneo",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Tourneo"
+  },
+  {
+    "id": 249,
+    "brand": "Ford",
+    "model": "Transit",
+    "group": "Ford Motor Company",
+    "country": "ΗΠΑ",
+    "displayName": "Ford Transit"
+  },
+  {
+    "id": 250,
+    "brand": "Nissan",
+    "model": "Micra",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Nissan Micra"
+  },
+  {
+    "id": 251,
+    "brand": "Nissan",
+    "model": "Juke",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Nissan Juke"
+  },
+  {
+    "id": 252,
+    "brand": "Nissan",
+    "model": "Qashqai",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Nissan Qashqai"
+  },
+  {
+    "id": 253,
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Nissan X-Trail"
+  },
+  {
+    "id": 254,
+    "brand": "Nissan",
+    "model": "Ariya",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Nissan Ariya"
+  },
+  {
+    "id": 255,
+    "brand": "Nissan",
+    "model": "Leaf",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Nissan Leaf"
+  },
+  {
+    "id": 256,
+    "brand": "Mitsubishi",
+    "model": "ASX",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Mitsubishi ASX"
+  },
+  {
+    "id": 257,
+    "brand": "Mitsubishi",
+    "model": "Eclipse Cross",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Mitsubishi Eclipse Cross"
+  },
+  {
+    "id": 258,
+    "brand": "Mitsubishi",
+    "model": "Outlander",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Mitsubishi Outlander"
+  },
+  {
+    "id": 259,
+    "brand": "Mitsubishi",
+    "model": "Space Star (μέχρι 2023)",
+    "group": "Nissan-Mitsubishi",
+    "country": "Ιαπωνία",
+    "displayName": "Mitsubishi Space Star (μέχρι 2023)"
+  },
+  {
+    "id": 260,
+    "brand": "Suzuki",
+    "model": "Swift",
+    "group": "Suzuki",
+    "country": "Ιαπωνία",
+    "displayName": "Suzuki Swift"
+  },
+  {
+    "id": 261,
+    "brand": "Suzuki",
+    "model": "Ignis",
+    "group": "Suzuki",
+    "country": "Ιαπωνία",
+    "displayName": "Suzuki Ignis"
+  },
+  {
+    "id": 262,
+    "brand": "Suzuki",
+    "model": "Vitara",
+    "group": "Suzuki",
+    "country": "Ιαπωνία",
+    "displayName": "Suzuki Vitara"
+  },
+  {
+    "id": 263,
+    "brand": "Suzuki",
+    "model": "S-Cross",
+    "group": "Suzuki",
+    "country": "Ιαπωνία",
+    "displayName": "Suzuki S-Cross"
+  },
+  {
+    "id": 264,
+    "brand": "Suzuki",
+    "model": "Across",
+    "group": "Suzuki",
+    "country": "Ιαπωνία",
+    "displayName": "Suzuki Across"
+  },
+  {
+    "id": 265,
+    "brand": "Suzuki",
+    "model": "Jimny",
+    "group": "Suzuki",
+    "country": "Ιαπωνία",
+    "displayName": "Suzuki Jimny"
+  },
+  {
+    "id": 266,
+    "brand": "Mazda",
+    "model": "Mazda2",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda Mazda2"
+  },
+  {
+    "id": 267,
+    "brand": "Mazda",
+    "model": "Mazda2 Hybrid",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda Mazda2 Hybrid"
+  },
+  {
+    "id": 268,
+    "brand": "Mazda",
+    "model": "Mazda3",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda Mazda3"
+  },
+  {
+    "id": 269,
+    "brand": "Mazda",
+    "model": "CX-30",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda CX-30"
+  },
+  {
+    "id": 270,
+    "brand": "Mazda",
+    "model": "CX-5",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda CX-5"
+  },
+  {
+    "id": 271,
+    "brand": "Mazda",
+    "model": "CX-60",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda CX-60"
+  },
+  {
+    "id": 272,
+    "brand": "Mazda",
+    "model": "CX-80",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda CX-80"
+  },
+  {
+    "id": 273,
+    "brand": "Mazda",
+    "model": "MX-30",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda MX-30"
+  },
+  {
+    "id": 274,
+    "brand": "Mazda",
+    "model": "MX-5",
+    "group": "Mazda",
+    "country": "Ιαπωνία",
+    "displayName": "Mazda MX-5"
+  },
+  {
+    "id": 275,
+    "brand": "Honda",
+    "model": "Jazz",
+    "group": "Honda",
+    "country": "Ιαπωνία",
+    "displayName": "Honda Jazz"
+  },
+  {
+    "id": 276,
+    "brand": "Honda",
+    "model": "Civic",
+    "group": "Honda",
+    "country": "Ιαπωνία",
+    "displayName": "Honda Civic"
+  },
+  {
+    "id": 277,
+    "brand": "Honda",
+    "model": "HR-V",
+    "group": "Honda",
+    "country": "Ιαπωνία",
+    "displayName": "Honda HR-V"
+  },
+  {
+    "id": 278,
+    "brand": "Honda",
+    "model": "CR-V",
+    "group": "Honda",
+    "country": "Ιαπωνία",
+    "displayName": "Honda CR-V"
+  },
+  {
+    "id": 279,
+    "brand": "Honda",
+    "model": "ZR-V",
+    "group": "Honda",
+    "country": "Ιαπωνία",
+    "displayName": "Honda ZR-V"
+  },
+  {
+    "id": 280,
+    "brand": "Honda",
+    "model": "e:Ny1",
+    "group": "Honda",
+    "country": "Ιαπωνία",
+    "displayName": "Honda e:Ny1"
+  },
+  {
+    "id": 281,
+    "brand": "Subaru",
+    "model": "Crosstrek/XV",
+    "group": "Subaru",
+    "country": "Ιαπωνία",
+    "displayName": "Subaru Crosstrek/XV"
+  },
+  {
+    "id": 282,
+    "brand": "Subaru",
+    "model": "Forester",
+    "group": "Subaru",
+    "country": "Ιαπωνία",
+    "displayName": "Subaru Forester"
+  },
+  {
+    "id": 283,
+    "brand": "Subaru",
+    "model": "Outback",
+    "group": "Subaru",
+    "country": "Ιαπωνία",
+    "displayName": "Subaru Outback"
+  },
+  {
+    "id": 284,
+    "brand": "Subaru",
+    "model": "Solterra",
+    "group": "Subaru",
+    "country": "Ιαπωνία",
+    "displayName": "Subaru Solterra"
+  },
+  {
+    "id": 285,
+    "brand": "Volvo",
+    "model": "EX30",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo EX30"
+  },
+  {
+    "id": 286,
+    "brand": "Volvo",
+    "model": "EX40 (XC40)",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo EX40 (XC40)"
+  },
+  {
+    "id": 287,
+    "brand": "Volvo",
+    "model": "EC40",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo EC40"
+  },
+  {
+    "id": 288,
+    "brand": "Volvo",
+    "model": "EX90",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo EX90"
+  },
+  {
+    "id": 289,
+    "brand": "Volvo",
+    "model": "XC60",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo XC60"
+  },
+  {
+    "id": 290,
+    "brand": "Volvo",
+    "model": "XC90",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo XC90"
+  },
+  {
+    "id": 291,
+    "brand": "Volvo",
+    "model": "S60",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo S60"
+  },
+  {
+    "id": 292,
+    "brand": "Volvo",
+    "model": "S90",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo S90"
+  },
+  {
+    "id": 293,
+    "brand": "Volvo",
+    "model": "V60",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo V60"
+  },
+  {
+    "id": 294,
+    "brand": "Volvo",
+    "model": "V90",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Volvo V90"
+  },
+  {
+    "id": 295,
+    "brand": "Polestar",
+    "model": "Polestar 2",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Polestar Polestar 2"
+  },
+  {
+    "id": 296,
+    "brand": "Polestar",
+    "model": "Polestar 3",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Polestar Polestar 3"
+  },
+  {
+    "id": 297,
+    "brand": "Polestar",
+    "model": "Polestar 4",
+    "group": "Geely Group",
+    "country": "Σουηδία",
+    "displayName": "Polestar Polestar 4"
+  },
+  {
+    "id": 298,
+    "brand": "Lynk & Co",
+    "model": "01",
+    "group": "Geely Group",
+    "country": "Κίνα/Σουηδία",
+    "displayName": "Lynk & Co 01"
+  },
+  {
+    "id": 299,
+    "brand": "Lynk & Co",
+    "model": "02",
+    "group": "Geely Group",
+    "country": "Κίνα/Σουηδία",
+    "displayName": "Lynk & Co 02"
+  },
+  {
+    "id": 300,
+    "brand": "Lynk & Co",
+    "model": "03",
+    "group": "Geely Group",
+    "country": "Κίνα/Σουηδία",
+    "displayName": "Lynk & Co 03"
+  },
+  {
+    "id": 301,
+    "brand": "Zeekr",
+    "model": "X",
+    "group": "Geely Group",
+    "country": "Κίνα",
+    "displayName": "Zeekr X"
+  },
+  {
+    "id": 302,
+    "brand": "Zeekr",
+    "model": "001",
+    "group": "Geely Group",
+    "country": "Κίνα",
+    "displayName": "Zeekr 001"
+  },
+  {
+    "id": 303,
+    "brand": "Zeekr",
+    "model": "7X",
+    "group": "Geely Group",
+    "country": "Κίνα",
+    "displayName": "Zeekr 7X"
+  },
+  {
+    "id": 304,
+    "brand": "Lotus",
+    "model": "Emira",
+    "group": "Geely Group",
+    "country": "Ην. Βασίλειο/Κίνα",
+    "displayName": "Lotus Emira"
+  },
+  {
+    "id": 305,
+    "brand": "Lotus",
+    "model": "Eletre",
+    "group": "Geely Group",
+    "country": "Ην. Βασίλειο/Κίνα",
+    "displayName": "Lotus Eletre"
+  },
+  {
+    "id": 306,
+    "brand": "Lotus",
+    "model": "Emeya",
+    "group": "Geely Group",
+    "country": "Ην. Βασίλειο/Κίνα",
+    "displayName": "Lotus Emeya"
+  },
+  {
+    "id": 307,
+    "brand": "MG",
+    "model": "MG3",
+    "group": "SAIC Motor",
+    "country": "Κίνα/Ην. Βασίλειο",
+    "displayName": "MG MG3"
+  },
+  {
+    "id": 308,
+    "brand": "MG",
+    "model": "MG4 EV",
+    "group": "SAIC Motor",
+    "country": "Κίνα/Ην. Βασίλειο",
+    "displayName": "MG MG4 EV"
+  },
+  {
+    "id": 309,
+    "brand": "MG",
+    "model": "MG5",
+    "group": "SAIC Motor",
+    "country": "Κίνα/Ην. Βασίλειο",
+    "displayName": "MG MG5"
+  },
+  {
+    "id": 310,
+    "brand": "MG",
+    "model": "ZS",
+    "group": "SAIC Motor",
+    "country": "Κίνα/Ην. Βασίλειο",
+    "displayName": "MG ZS"
+  },
+  {
+    "id": 311,
+    "brand": "MG",
+    "model": "HS",
+    "group": "SAIC Motor",
+    "country": "Κίνα/Ην. Βασίλειο",
+    "displayName": "MG HS"
+  },
+  {
+    "id": 312,
+    "brand": "MG",
+    "model": "Cyberster",
+    "group": "SAIC Motor",
+    "country": "Κίνα/Ην. Βασίλειο",
+    "displayName": "MG Cyberster"
+  },
+  {
+    "id": 313,
+    "brand": "Chery",
+    "model": "Tiggo 7",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Chery Tiggo 7"
+  },
+  {
+    "id": 314,
+    "brand": "Chery",
+    "model": "Tiggo 8",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Chery Tiggo 8"
+  },
+  {
+    "id": 315,
+    "brand": "Chery",
+    "model": "Tiggo 9",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Chery Tiggo 9"
+  },
+  {
+    "id": 316,
+    "brand": "Omoda",
+    "model": "Omoda 5",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Omoda Omoda 5"
+  },
+  {
+    "id": 317,
+    "brand": "Omoda",
+    "model": "Omoda 7",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Omoda Omoda 7"
+  },
+  {
+    "id": 318,
+    "brand": "Omoda",
+    "model": "Omoda 9",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Omoda Omoda 9"
+  },
+  {
+    "id": 319,
+    "brand": "Jaecoo",
+    "model": "Jaecoo 7",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Jaecoo Jaecoo 7"
+  },
+  {
+    "id": 320,
+    "brand": "Jaecoo",
+    "model": "Jaecoo 8",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Jaecoo Jaecoo 8"
+  },
+  {
+    "id": 321,
+    "brand": "Jetour",
+    "model": "Jetour T2 / T1 (επιλεγμένες αγορές)",
+    "group": "Chery Group",
+    "country": "Κίνα",
+    "displayName": "Jetour Jetour T2 / T1 (επιλεγμένες αγορές)"
+  },
+  {
+    "id": 322,
+    "brand": "BYD",
+    "model": "Dolphin Surf",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Dolphin Surf"
+  },
+  {
+    "id": 323,
+    "brand": "BYD",
+    "model": "Dolphin",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Dolphin"
+  },
+  {
+    "id": 324,
+    "brand": "BYD",
+    "model": "Seal",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Seal"
+  },
+  {
+    "id": 325,
+    "brand": "BYD",
+    "model": "Seal U",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Seal U"
+  },
+  {
+    "id": 326,
+    "brand": "BYD",
+    "model": "Sealion 7",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Sealion 7"
+  },
+  {
+    "id": 327,
+    "brand": "BYD",
+    "model": "Atto 3",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Atto 3"
+  },
+  {
+    "id": 328,
+    "brand": "BYD",
+    "model": "Han",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Han"
+  },
+  {
+    "id": 329,
+    "brand": "BYD",
+    "model": "Tang",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Tang"
+  },
+  {
+    "id": 330,
+    "brand": "BYD",
+    "model": "Song Plus",
+    "group": "BYD",
+    "country": "Κίνα",
+    "displayName": "BYD Song Plus"
+  },
+  {
+    "id": 331,
+    "brand": "Leapmotor",
+    "model": "T03",
+    "group": "Stellantis-Leapmotor JV",
+    "country": "Κίνα",
+    "displayName": "Leapmotor T03"
+  },
+  {
+    "id": 332,
+    "brand": "Leapmotor",
+    "model": "C10",
+    "group": "Stellantis-Leapmotor JV",
+    "country": "Κίνα",
+    "displayName": "Leapmotor C10"
+  },
+  {
+    "id": 333,
+    "brand": "Leapmotor",
+    "model": "B10",
+    "group": "Stellantis-Leapmotor JV",
+    "country": "Κίνα",
+    "displayName": "Leapmotor B10"
+  },
+  {
+    "id": 334,
+    "brand": "Tesla",
+    "model": "Model 3",
+    "group": "Tesla",
+    "country": "ΗΠΑ",
+    "displayName": "Tesla Model 3"
+  },
+  {
+    "id": 335,
+    "brand": "Tesla",
+    "model": "Model Y",
+    "group": "Tesla",
+    "country": "ΗΠΑ",
+    "displayName": "Tesla Model Y"
+  },
+  {
+    "id": 336,
+    "brand": "Tesla",
+    "model": "Model S",
+    "group": "Tesla",
+    "country": "ΗΠΑ",
+    "displayName": "Tesla Model S"
+  },
+  {
+    "id": 337,
+    "brand": "Tesla",
+    "model": "Model X",
+    "group": "Tesla",
+    "country": "ΗΠΑ",
+    "displayName": "Tesla Model X"
+  },
+  {
+    "id": 338,
+    "brand": "Jaguar",
+    "model": "E-Pace",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Jaguar E-Pace"
+  },
+  {
+    "id": 339,
+    "brand": "Jaguar",
+    "model": "F-Pace",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Jaguar F-Pace"
+  },
+  {
+    "id": 340,
+    "brand": "Jaguar",
+    "model": "F-Type (μέχρι 2024)",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Jaguar F-Type (μέχρι 2024)"
+  },
+  {
+    "id": 341,
+    "brand": "Land Rover",
+    "model": "Defender",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Defender"
+  },
+  {
+    "id": 342,
+    "brand": "Land Rover",
+    "model": "Discovery",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Discovery"
+  },
+  {
+    "id": 343,
+    "brand": "Land Rover",
+    "model": "Discovery Sport",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Discovery Sport"
+  },
+  {
+    "id": 344,
+    "brand": "Land Rover",
+    "model": "Range Rover",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Range Rover"
+  },
+  {
+    "id": 345,
+    "brand": "Land Rover",
+    "model": "Range Rover Sport",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Range Rover Sport"
+  },
+  {
+    "id": 346,
+    "brand": "Land Rover",
+    "model": "Range Rover Velar",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Range Rover Velar"
+  },
+  {
+    "id": 347,
+    "brand": "Land Rover",
+    "model": "Range Rover Evoque",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Land Rover Range Rover Evoque"
+  },
+  {
+    "id": 348,
+    "brand": "Aston Martin",
+    "model": "Vantage",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Aston Martin Vantage"
+  },
+  {
+    "id": 349,
+    "brand": "Aston Martin",
+    "model": "DB12",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Aston Martin DB12"
+  },
+  {
+    "id": 350,
+    "brand": "Aston Martin",
+    "model": "DBX",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Aston Martin DBX"
+  },
+  {
+    "id": 351,
+    "brand": "Ferrari",
+    "model": "Roma",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ιταλία",
+    "displayName": "Ferrari Roma"
+  },
+  {
+    "id": 352,
+    "brand": "Ferrari",
+    "model": "Portofino/Amalfi",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ιταλία",
+    "displayName": "Ferrari Portofino/Amalfi"
+  },
+  {
+    "id": 353,
+    "brand": "Ferrari",
+    "model": "296",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ιταλία",
+    "displayName": "Ferrari 296"
+  },
+  {
+    "id": 354,
+    "brand": "Ferrari",
+    "model": "SF90",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ιταλία",
+    "displayName": "Ferrari SF90"
+  },
+  {
+    "id": 355,
+    "brand": "Ferrari",
+    "model": "Purosangue",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ιταλία",
+    "displayName": "Ferrari Purosangue"
+  },
+  {
+    "id": 356,
+    "brand": "Ferrari",
+    "model": "12Cilindri",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ιταλία",
+    "displayName": "Ferrari 12Cilindri"
+  },
+  {
+    "id": 357,
+    "brand": "McLaren",
+    "model": "Artura",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "McLaren Artura"
+  },
+  {
+    "id": 358,
+    "brand": "McLaren",
+    "model": "750S",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "McLaren 750S"
+  },
+  {
+    "id": 359,
+    "brand": "McLaren",
+    "model": "GTS",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "McLaren GTS"
+  },
+  {
+    "id": 360,
+    "brand": "Rolls-Royce",
+    "model": "Ghost",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Rolls-Royce Ghost"
+  },
+  {
+    "id": 361,
+    "brand": "Rolls-Royce",
+    "model": "Phantom",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Rolls-Royce Phantom"
+  },
+  {
+    "id": 362,
+    "brand": "Rolls-Royce",
+    "model": "Cullinan",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Rolls-Royce Cullinan"
+  },
+  {
+    "id": 363,
+    "brand": "Rolls-Royce",
+    "model": "Spectre",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Ην. Βασίλειο",
+    "displayName": "Rolls-Royce Spectre"
+  },
+  {
+    "id": 364,
+    "brand": "Rimac",
+    "model": "Nevera",
+    "group": "Ανεξάρτητα – Πολυτελείας",
+    "country": "Κροατία",
+    "displayName": "Rimac Nevera"
+  },
+  {
+    "id": 365,
+    "brand": "VinFast",
+    "model": "VF 6",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Βιετνάμ",
+    "displayName": "VinFast VF 6"
+  },
+  {
+    "id": 366,
+    "brand": "VinFast",
+    "model": "VF 7",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Βιετνάμ",
+    "displayName": "VinFast VF 7"
+  },
+  {
+    "id": 367,
+    "brand": "VinFast",
+    "model": "VF 8",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Βιετνάμ",
+    "displayName": "VinFast VF 8"
+  },
+  {
+    "id": 368,
+    "brand": "VinFast",
+    "model": "VF 9",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Βιετνάμ",
+    "displayName": "VinFast VF 9"
+  },
+  {
+    "id": 369,
+    "brand": "NIO",
+    "model": "ET5",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "NIO ET5"
+  },
+  {
+    "id": 370,
+    "brand": "NIO",
+    "model": "ET7",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "NIO ET7"
+  },
+  {
+    "id": 371,
+    "brand": "NIO",
+    "model": "EL6",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "NIO EL6"
+  },
+  {
+    "id": 372,
+    "brand": "NIO",
+    "model": "EL7",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "NIO EL7"
+  },
+  {
+    "id": 373,
+    "brand": "NIO",
+    "model": "ES8",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "NIO ES8"
+  },
+  {
+    "id": 374,
+    "brand": "Xpeng",
+    "model": "G6",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "Xpeng G6"
+  },
+  {
+    "id": 375,
+    "brand": "Xpeng",
+    "model": "G9",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "Xpeng G9"
+  },
+  {
+    "id": 376,
+    "brand": "Xpeng",
+    "model": "P7",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "Xpeng P7"
+  },
+  {
+    "id": 377,
+    "brand": "GWM / Ora",
+    "model": "Ora 03 (Funky Cat)",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "GWM / Ora Ora 03 (Funky Cat)"
+  },
+  {
+    "id": 378,
+    "brand": "GWM / Ora",
+    "model": "Haval H6",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Κίνα",
+    "displayName": "GWM / Ora Haval H6"
+  },
+  {
+    "id": 379,
+    "brand": "KGM (SsangYong)",
+    "model": "Torres",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Ν. Κορέα",
+    "displayName": "KGM (SsangYong) Torres"
+  },
+  {
+    "id": 380,
+    "brand": "KGM (SsangYong)",
+    "model": "Tivoli",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Ν. Κορέα",
+    "displayName": "KGM (SsangYong) Tivoli"
+  },
+  {
+    "id": 381,
+    "brand": "KGM (SsangYong)",
+    "model": "Rexton",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Ν. Κορέα",
+    "displayName": "KGM (SsangYong) Rexton"
+  },
+  {
+    "id": 382,
+    "brand": "KGM (SsangYong)",
+    "model": "Musso",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "Ν. Κορέα",
+    "displayName": "KGM (SsangYong) Musso"
+  },
+  {
+    "id": 383,
+    "brand": "Cadillac",
+    "model": "Lyriq",
+    "group": "Λοιπά – Νεοεισερχόμενα",
+    "country": "ΗΠΑ",
+    "displayName": "Cadillac Lyriq"
+  }
+]
