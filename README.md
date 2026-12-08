@@ -1,37 +1,36 @@
-# Avis Sales CRM | Vehicle Sales & Business Intelligence
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-An interactive local sales CRM and inventory management web application built with Next.js and Tailwind CSS, running live on Vercel.
+## Getting Started
 
-## Architectural Philosophy & Overview
+First, run the development server:
 
-Avis Sales CRM operates as a modern web application structured around the **Next.js App Router**, cleanly separating server-side API endpoints from client-side interactive views (`'use client'`). 
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-The application connects daily vehicle sales operations directly to customer relationship management and automated business intelligence reporting. By processing transaction records through custom REST API handlers, the system aggregates sales data, tracks payment methods, fuel types, and monitors operational metrics such as service/garage returns in real-time. The architecture emphasizes modular components, strict type safety via TypeScript, and responsive UI layouts powered by Tailwind CSS.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Tech Stack
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-* **Framework:** Next.js (App Router, Server & Client Components)
-* **Styling:** Tailwind CSS (Utility-first responsive design)
-* **Language:** TypeScript / React 
-* **Database & Persistence:** Custom API routing supporting JSON/Database operations
-* **Hosting & Deployment:** Vercel (Automatic continuous deployment linked to the GitHub repository)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Codebase Structure & File Breakdown
+## Learn More
 
-The project follows an organized Next.js directory layout designed for scalability and clear separation of concerns:
+To learn more about Next.js, take a look at the following resources:
 
-* `app/page.tsx`: The primary entry point and operational dashboard form. It handles complex user input for sales data, comprehensive customer information, vehicle specifications (mileage, fuel types, purchase values), and transaction specifics.
-* `app/history/page.tsx`: Controls the comprehensive sales history view (`/history`). It features dynamic text-based search filtering across multiple fields (customer name, phone, email, vehicle models) and provides interactive modal views for inspecting, editing, or deleting past records, including the specialized garage return parameter (`garageReturn`).
-* `app/reports/page.tsx`: Controls the Business Intelligence & Reports view (`/reports`). It implements dynamic date-range filtering (daily, weekly, monthly, yearly, or all) and automated KPI calculations for total profits, sales volumes, average margins, and category distribution percentages.
-* `app/api/sales/route.ts`: Serves as the backend API routing layer for managing data persistence, securely processing CRUD operations (`GET`, `POST`, `PUT`, `DELETE`) to handle transaction records.
-* `types/sale.ts`: Defines the core TypeScript interfaces and types for sales records, ensuring strict type safety and data consistency across client components and backend API routes.
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## Core Features & Operations
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-* **Real-time Data Entry & Validation:** Form submissions capture complete customer profiles alongside technical vehicle details, instantly updating the central database.
-* **Interactive History & Management Modals:** Allows users to audit historical sales, instantly filter records via an intuitive search bar, and modify entries on-the-fly through state-managed modals.
-* **Business Intelligence Dashboard:** Automatically aggregates metrics to display high-level KPIs, payment method breakdowns (Cash vs. Loan), fuel type preferences, and service return error rates.
+## Deploy on Vercel
 
-## Deployment & Hosting
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-The project is hosted live on **Vercel**, configured to automatically build and deploy updates directly from the main branch of the GitHub repository. Production builds rely on Next.js optimized bundling, server-side rendering advantages, and serverless API routing.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

@@ -2,11 +2,13 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { Sale } from '@/types/sale';
+import { Vehicle } from '@/types/vehicle';
+import { getVehicles, updateVehicle } from '@/lib/db';
 import Link from 'next/link';
 
 export default function Home() {
   const [sales, setSales] = useState<Sale[]>([]);
-  const [cars, setCars] = useState<string[]>([]);
+  const [inventoryVehicles, setInventoryVehicles] = useState<Vehicle[]>([]);
   const [note, setNote] = useState('');
   
   // States για τα custom dropdowns
@@ -21,6 +23,7 @@ export default function Home() {
     email: '',
     interestCar: '',
     paymentMethod: 'Μετρητά' as 'Μετρητά' | 'Δάνειο',
+    purchasedCarId: '',
     purchasedCar: '',
     mileage: 0,
     fuelType: 'Βενζίνη' as 'Βενζίνη' | 'Diesel' | 'Hybrid' | 'Electric',
@@ -37,10 +40,9 @@ export default function Home() {
       .then((data) => setSales(data))
       .catch((err) => console.log('Error loading sales:', err));
 
-    fetch('/api/cars')
-      .then((res) => res.json())
-      .then((data) => setCars(data))
-      .catch((err) => console.log('Error loading cars:', err));
+    getVehicles()
+      .then((data) => setInventoryVehicles(data))
+      .catch((err) => console.log('Error loading inventory:', err));
 
     // Κλείσιμο του dropdown αν ο χρήστης κάνει κλικ εκτός αυτού
     const handleClickOutside = (event: MouseEvent) => {
@@ -67,6 +69,7 @@ export default function Home() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    
     const res = await fetch('/api/sales', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -74,9 +77,20 @@ export default function Home() {
     });
     const newSale = await res.json();
     setSales([...sales, newSale]);
+
+    if (form.purchasedCarId) {
+      const selectedVeh = inventoryVehicles.find(v => v.id === form.purchasedCarId);
+      if (selectedVeh) {
+        await updateVehicle(form.purchasedCarId, {
+          ...selectedVeh,
+          status: 'Πουλημένο'
+        });
+      }
+    }
+
     setForm({
       fullName: '', phone: '', email: '', interestCar: '',
-      paymentMethod: 'Μετρητά', purchasedCar: '', mileage: 0,
+      paymentMethod: 'Μετρητά', purchasedCarId: '', purchasedCar: '', mileage: 0,
       fuelType: 'Βενζίνη', purchaseValue: 0, workDone: '',
       profit: 0, garageReturn: 'Όχι', date: todayStr,
     });
@@ -85,12 +99,14 @@ export default function Home() {
   const totalProfit = sales.reduce((acc, curr) => acc + curr.profit, 0);
   const totalValue = sales.reduce((acc, curr) => acc + curr.purchaseValue, 0);
 
-  // Φιλτράρισμα αυτοκινήτων βάσει αυτού που γράφει ο χρήστης
-  const filteredInterestCars = cars.filter(c => 
-    c.toLowerCase().includes(form.interestCar.toLowerCase())
+  const availableInventory = inventoryVehicles.filter(v => v.status !== 'Πουλημένο');
+
+  const filteredInterestCars = inventoryVehicles.filter(v => 
+    v.model.toLowerCase().includes(form.interestCar.toLowerCase())
   );
-  const filteredPurchasedCars = cars.filter(c => 
-    c.toLowerCase().includes(form.purchasedCar.toLowerCase())
+  const filteredPurchasedCars = availableInventory.filter(v => 
+    v.model.toLowerCase().includes(form.purchasedCar.toLowerCase()) ||
+    (v.plateNumber && v.plateNumber.toLowerCase().includes(form.purchasedCar.toLowerCase()))
   );
 
   return (
@@ -98,36 +114,40 @@ export default function Home() {
       <div className="max-w-6xl mx-auto space-y-8">
         
         {/* Header & Dashboard */}
-        <header className="flex flex-col md:flex-row justify-between items-center bg-white p-6 rounded-xl shadow-sm border gap-4">
+        <header className="flex flex-col lg:flex-row justify-between items-center bg-white p-6 rounded-xl shadow-sm border gap-4">
           <div>
-            <h1 className="text-2xl font-bold text-blue-600">Avis Sales CRM</h1>
-            <p className="text-sm text-gray-500">Τοπικό σύστημα διαχείρισης πωλήσεων</p>
+            <h1 className="text-2xl font-bold text-blue-600">Avis Sales CRM & ERP</h1>
+            <p className="text-sm text-gray-500">Σύστημα διαχείρισης πωλήσεων και διασύνδεσης στόλου</p>
           </div>
           
-          <div className="flex flex-wrap items-center gap-4">
-            <div className="bg-blue-50 p-3 rounded-lg border border-blue-100 text-right">
-              <p className="text-xs text-blue-600 font-medium">Συνολικό Κέρδος</p>
-              <p className="text-lg font-bold">€{totalProfit.toLocaleString()}</p>
+          <div className="flex items-center gap-3">
+            <div className="bg-blue-50 px-3 py-2 rounded-lg border border-blue-100 text-right">
+              <p className="text-[10px] text-blue-600 font-medium uppercase">Συνολικό Κέρδος</p>
+              <p className="text-base font-bold">€{totalProfit.toLocaleString()}</p>
             </div>
-            <div className="bg-green-50 p-3 rounded-lg border border-green-100 text-right">
-              <p className="text-xs text-green-600 font-medium">Συνολική Αξία</p>
-              <p className="text-lg font-bold">€{totalValue.toLocaleString()}</p>
+            <div className="bg-green-50 px-3 py-2 rounded-lg border border-green-100 text-right">
+              <p className="text-[10px] text-green-600 font-medium uppercase">Συνολική Αξία</p>
+              <p className="text-base font-bold">€{totalValue.toLocaleString()}</p>
             </div>
             
-            <div className="flex gap-2">
-              <Link
-                href="/reports"
-                className="bg-purple-600 text-white px-4 py-3 rounded-lg text-sm font-semibold hover:bg-purple-700 transition flex items-center gap-2 shadow-sm"
-              >
-                📊 Reports
-              </Link>
-              <Link
-                href="/history"
-                className="bg-blue-600 text-white px-4 py-3 rounded-lg text-sm font-semibold hover:bg-blue-700 transition flex items-center gap-2 shadow-sm"
-              >
-                📜 Προβολή Ιστορικού
-              </Link>
-            </div>
+            <Link
+              href="/inventory"
+              className="bg-slate-900 text-white px-3.5 py-2.5 rounded-lg text-xs font-semibold hover:bg-slate-800 transition flex items-center gap-1.5 shadow-sm border border-slate-800 whitespace-nowrap"
+            >
+              📦 Διαχείριση Στόλου
+            </Link>
+            <Link
+              href="/reports"
+              className="bg-purple-600 text-white px-3.5 py-2.5 rounded-lg text-xs font-semibold hover:bg-purple-700 transition flex items-center gap-1.5 shadow-sm whitespace-nowrap"
+            >
+              📊 Reports
+            </Link>
+            <Link
+              href="/history"
+              className="bg-blue-600 text-white px-3.5 py-2.5 rounded-lg text-xs font-semibold hover:bg-blue-700 transition flex items-center gap-1.5 shadow-sm whitespace-nowrap"
+            >
+              📜 Προβολή Ιστορικού
+            </Link>
           </div>
         </header>
 
@@ -186,16 +206,17 @@ export default function Home() {
               />
               {activeDropdown === 'interest' && filteredInterestCars.length > 0 && (
                 <ul className="absolute z-50 left-0 right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-xl max-h-60 overflow-y-auto">
-                  {filteredInterestCars.map((car, idx) => (
+                  {filteredInterestCars.map((veh) => (
                     <li
-                      key={idx}
+                      key={veh.id}
                       onClick={() => {
-                        setForm({ ...form, interestCar: car });
+                        setForm({ ...form, interestCar: veh.model });
                         setActiveDropdown(null);
                       }}
-                      className="px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-blue-600 cursor-pointer border-b border-gray-50 last:border-none transition"
+                      className="px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-blue-600 cursor-pointer border-b border-gray-50 last:border-none transition flex justify-between items-center"
                     >
-                      {car}
+                      <span>{veh.model}</span>
+                      <span className="text-xs text-gray-400 font-mono">{veh.plateNumber || veh.vin || ''}</span>
                     </li>
                   ))}
                 </ul>
@@ -211,27 +232,38 @@ export default function Home() {
             <div className="relative">
               <input 
                 type="text" 
-                placeholder="Αυτοκίνητο που αγόρασε" 
+                placeholder="Αυτοκίνητο που αγόρασε (από Στόλο)" 
                 value={form.purchasedCar} 
                 onFocus={() => setActiveDropdown('purchased')}
                 onChange={(e) => {
-                  setForm({ ...form, purchasedCar: e.target.value });
+                  setForm({ ...form, purchasedCar: e.target.value, purchasedCarId: '' });
                   setActiveDropdown('purchased');
                 }} 
-                className="border p-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-blue-500" 
+                className="border p-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-blue-500 font-semibold text-blue-900" 
               />
               {activeDropdown === 'purchased' && filteredPurchasedCars.length > 0 && (
                 <ul className="absolute z-50 left-0 right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-xl max-h-60 overflow-y-auto">
-                  {filteredPurchasedCars.map((car, idx) => (
+                  {filteredPurchasedCars.map((veh) => (
                     <li
-                      key={idx}
+                      key={veh.id}
                       onClick={() => {
-                        setForm({ ...form, purchasedCar: car });
+                        setForm({ 
+                          ...form, 
+                          purchasedCar: veh.model, 
+                          purchasedCarId: veh.id || '',
+                          purchaseValue: veh.purchaseValue || form.purchaseValue,
+                          mileage: veh.mileage || form.mileage,
+                          fuelType: veh.fuelType || form.fuelType
+                        });
                         setActiveDropdown(null);
                       }}
-                      className="px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-blue-600 cursor-pointer border-b border-gray-50 last:border-none transition"
+                      className="px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-blue-600 cursor-pointer border-b border-gray-50 last:border-none transition flex justify-between items-center"
                     >
-                      {car}
+                      <div>
+                        <div className="font-semibold">{veh.model}</div>
+                        <div className="text-xs text-gray-400">{veh.plateNumber} • Κόστος: €{veh.purchaseValue}</div>
+                      </div>
+                      <span className="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded">{veh.status}</span>
                     </li>
                   ))}
                 </ul>
@@ -260,7 +292,7 @@ export default function Home() {
             </div>
             
             <div className="md:col-span-3">
-              <button type="submit" className="w-full bg-blue-600 text-white p-3 rounded-md font-semibold hover:bg-blue-700 transition">Αποθήκευση Πώλησης</button>
+              <button type="submit" className="w-full bg-blue-600 text-white p-3 rounded-md font-semibold hover:bg-blue-700 transition">Αποθήκευση Πώλησης & Ενημέρωση Στόλου</button>
             </div>
           </form>
         </section>
